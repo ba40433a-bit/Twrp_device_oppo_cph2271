@@ -61,3 +61,4 @@ jobs:
         with:
           name: TWRP-CPH2271-recovery
           path: ~/twrp/out/target/product/CPH2271/recovery.img
+        
